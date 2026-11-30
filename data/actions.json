@@ -52,6 +52,7 @@
         "Action_MeshWithRunningBack",
         "Action_MissTackle",
         "Action_None",
+        "Action_OnsideKick",
         "Action_OverrunFit",
         "Action_PassBlock",
         "Action_PassProtect",
@@ -190,6 +191,7 @@
         "Mesh With Running Back",
         "Miss Tackle",
         "None",
+        "Onside Kick",
         "Overrun Fit",
         "Pass Block",
         "Pass Protect",
@@ -531,6 +533,11 @@
             "definition": "A temporal label used when the player is visible but is not performing any defined football action in the action taxonomy during the annotated interval.",
             "start": "When the player's previous defined action ends and no new defined action has begun.",
             "end": "When the player begins a defined action or the annotated interval ends."
+        },
+        "Onside Kick": {
+            "definition": "A kicker's action of deliberately striking the football with the foot using a controlled, short-distance kick intended to give the kicking team an opportunity to recover possession before the receiving team secures the ball.",
+            "start": "When the kicker begins the committed forward swing of the kicking leg toward the football to execute the onside kick.",
+            "end": "When the kicking foot contacts the football and the ball separates from the foot, beginning its intended short-distance trajectory along the ground or through the air."
         },
         "Overrun Fit": {
             "definition": "A defender flows too fast or too far past the runner’s path, creating an opening behind or inside of his intended fit.",
