@@ -5,21 +5,22 @@
 - Total discovered: 44
 - Total preflight ready: 44
 - Total preflight failed: 0
-- Total selected after filters: 42
-- Total attempted: 42
+- Total selected after filters: 1
+- Total attempted: 1
 - PASS: 0
-- WARNING: 41
+- WARNING: 0
 - FAILED: 1
 - SKIPPED: 0
-- Total validation warnings: 4058
-- Total validation errors: 1
-- Total elapsed seconds: 126.422
+- EXCLUDED: 0
+- Total validation warnings: 119
+- Total validation errors: 2
+- Total elapsed seconds: 7.652
 
 ## Dataset Quality Signals
 
-- Total unknown/unassigned tracks: 570 (across 42 clips)
-- Total missing-box warnings: 2830 (across 42 clips)
-- Clips with no ball track: 42
+- Total unknown/unassigned tracks: 20 (across 1 clips)
+- Total missing-box warnings: 77 (across 1 clips)
+- Clips with no ball track: 1
 
 ## Failure Reasons
 
@@ -29,12 +30,12 @@
 
 ## Results By Play Type
 
-| Play Type | Discovered | Selected | PASS | WARNING | FAILED | SKIPPED |
-|---|---:|---:|---:|---:|---:|---:|
-| OnsideKickRecovery | 42 | 42 | 0 | 41 | 1 | 0 |
+| Play Type | Discovered | Selected | PASS | WARNING | FAILED | SKIPPED | EXCLUDED |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| OnsideKickRecovery | 1 | 1 | 0 | 0 | 1 | 0 | 0 |
 
 ## Failed Clips
 
 | Clip Name | Play Name | Video ID | Failure Type | Message |
 |---|---|---|---|---|
-| OnsideKickRecovery_19 | OnsideKickRecovery | 19 | enrichment | Enriched with 1 validation error(s) |
+| OnsideKickRecovery_34 | OnsideKickRecovery | 34 | enrichment | Enriched with 2 validation error(s) |
